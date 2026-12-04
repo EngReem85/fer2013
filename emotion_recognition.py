@@ -16,7 +16,8 @@ from tensorflow.keras.callbacks import EarlyStopping, ReduceLROnPlateau, ModelCh
 from tensorflow.keras.regularizers import l2
 
 # 1️⃣ Load data
-data_path = r"C:\Users\ralfa\OneDrive\fer2013\fer2013_dataset_enhanced.csv"
+# Created by "Fer2013 Dataset.py"
+data_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "fer2013_dataset_enhanced.csv")
 if not os.path.exists(data_path):
     raise FileNotFoundError(f"⚠ File not found: {data_path}")
 

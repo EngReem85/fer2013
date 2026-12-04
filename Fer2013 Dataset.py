@@ -15,10 +15,12 @@ logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(
 logger = logging.getLogger(__name__)
 
 # Path settings
-train_dir = r"C:\Users\ralfa\OneDrive\fer2013\train"
-test_dir = r"C:\Users\ralfa\OneDrive\fer2013\test"
-output_csv = "fer2013_dataset_enhanced.csv"
-output_npy = "fer2013_arrays.npz"
+# Put the Kaggle images in data/train and data/test (one folder per emotion)
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+train_dir = os.path.join(BASE_DIR, "data", "train")
+test_dir = os.path.join(BASE_DIR, "data", "test")
+output_csv = os.path.join(BASE_DIR, "data", "fer2013_dataset_enhanced.csv")
+output_npy = os.path.join(BASE_DIR, "data", "fer2013_arrays.npz")
 
 # Emotion mapping (standard FER2013 mapping)
 emotion_mapping = {
